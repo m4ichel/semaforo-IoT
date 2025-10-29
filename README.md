@@ -18,6 +18,6 @@ Primeiramente, o ESP32 foi conectado à protoboard com alguns de seus pinos liga
 
 ## Correção da atividade:
 
-
+"A montagem está bem documentada, com imagens e vídeo comprovando quem fez. O código  também é funcional e cumpre o objetivo proposto com a utilização de ponteiros, como foi pedido na aula. Além disso, a documentação está bem organizada e os fios, também. Entretanto, não foi adicionado um elemento a mais no circuito."
 
 Atividade feita por **Lucas Michel Pereira** e corrigido por **Sofia Della Zuana Arone** e **Cristiano Benites**
