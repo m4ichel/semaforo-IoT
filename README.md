@@ -20,4 +20,4 @@ Primeiramente, o ESP32 foi conectado à protoboard com alguns de seus pinos liga
 
 
 
-Atividade feita por **Lucas Michel Pereira** e corrigido por **Caroline Moraes Paz** e **Cristiano Benites**
+Atividade feita por **Lucas Michel Pereira** e corrigido por **Sofia Della Zuana Arone** e **Cristiano Benites**
